@@ -5,7 +5,7 @@
 
 import type { Dependency } from "../source.ts";
 
-const LIBDEFLATE_COMMIT = "c8c56a20f8f621e6a966b716b31f1dedab6a41e3";
+const LIBDEFLATE_COMMIT = "d168ceba9e89e6db03f463dfb0b05e1cf5dd2cf3";
 
 export const libdeflate: Dependency = {
   name: "libdeflate",
