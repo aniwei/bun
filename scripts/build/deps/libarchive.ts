@@ -12,7 +12,7 @@
 import type { Dependency } from "../source.ts";
 import { depBuildDir } from "../source.ts";
 
-const LIBARCHIVE_COMMIT = "ded82291ab41d5e355831b96b0e1ff49e24d8939";
+const LIBARCHIVE_COMMIT = "68acf70c1fb6e490e45bbd0c29590945c29a069d";
 
 export const libarchive: Dependency = {
   name: "libarchive",
